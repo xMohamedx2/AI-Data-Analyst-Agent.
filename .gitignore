@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.DS_Store
+
+# Data
+data/uploads/
+*.csv
+*.xlsx
+*.xls
+!ai-data-analyst/backend/data/samples/*.csv
+ai-data-analyst/backend/data/uploads/*
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+.npm
+ai-data-analyst/frontend/.next/
+ai-data-analyst/frontend/node_modules/
+ai-data-analyst/frontend/.env.local
+
+# IDE
+.idea/
+.vscode/
+
+# Build
+build/
+*.egg-info/

@@ -1,0 +1,36 @@
+order_id,order_date,customer_id,product_category,product_name,quantity,unit_price,revenue,discount_pct,returned,country,payment_method
+ORD-001,2024-01-03,CUST-142,Electronics,Wireless Headphones,2,89.99,179.98,0,false,USA,Credit Card
+ORD-002,2024-01-03,CUST-287,Clothing,Winter Jacket,1,149.99,149.99,10,false,Canada,PayPal
+ORD-003,2024-01-04,CUST-398,Electronics,Smart Watch,1,299.99,299.99,0,false,UK,Credit Card
+ORD-004,2024-01-04,CUST-142,Books,Data Science Handbook,3,39.99,119.97,5,false,USA,Credit Card
+ORD-005,2024-01-05,CUST-512,Electronics,Laptop Stand,1,49.99,49.99,0,true,Germany,Credit Card
+ORD-006,2024-01-05,CUST-623,Clothing,Running Shoes,2,79.99,159.98,0,false,USA,Debit Card
+ORD-007,2024-01-06,CUST-734,Home,Coffee Maker,1,129.99,129.99,15,false,USA,Credit Card
+ORD-008,2024-01-07,CUST-845,Electronics,Bluetooth Speaker,3,59.99,179.97,0,false,Australia,PayPal
+ORD-009,2024-01-08,CUST-287,Home,Air Purifier,1,249.99,249.99,0,false,Canada,Credit Card
+ORD-010,2024-01-08,CUST-956,Electronics,USB-C Hub,2,39.99,79.98,0,true,UK,Credit Card
+ORD-011,2024-01-09,CUST-101,Clothing,Dress Shirt,4,59.99,239.96,10,false,USA,PayPal
+ORD-012,2024-01-10,CUST-213,Books,ML Engineering,2,44.99,89.98,0,false,USA,Debit Card
+ORD-013,2024-01-10,CUST-324,Electronics,Noise Canceling Earbuds,1,179.99,179.99,5,false,Germany,Credit Card
+ORD-014,2024-01-11,CUST-435,Home,Robot Vacuum,1,399.99,399.99,20,false,USA,Credit Card
+ORD-015,2024-01-12,CUST-546,Clothing,Yoga Pants,3,49.99,149.97,0,false,Canada,Credit Card
+ORD-016,2024-01-14,CUST-657,Electronics,Mechanical Keyboard,1,129.99,129.99,0,false,Australia,PayPal
+ORD-017,2024-01-15,CUST-768,Books,Python Cookbook,5,34.99,174.95,0,false,USA,Debit Card
+ORD-018,2024-01-16,CUST-879,Electronics,Webcam HD,2,79.99,159.98,10,true,UK,Credit Card
+ORD-019,2024-01-17,CUST-142,Home,Desk Lamp,1,45.99,45.99,0,false,USA,Credit Card
+ORD-020,2024-01-18,CUST-990,Electronics,Monitor 27",1,449.99,449.99,0,false,Germany,Credit Card
+ORD-021,2024-01-20,CUST-101,Clothing,Waterproof Jacket,2,199.99,399.98,15,false,USA,Credit Card
+ORD-022,2024-01-22,CUST-287,Electronics,Smart TV 55",1,699.99,699.99,0,false,Canada,Credit Card
+ORD-023,2024-01-23,CUST-398,Books,System Design Interview,3,29.99,89.97,0,false,UK,PayPal
+ORD-024,2024-01-25,CUST-512,Home,Standing Desk,1,549.99,549.99,10,false,USA,Credit Card
+ORD-025,2024-01-26,CUST-623,Electronics,Gaming Mouse,2,69.99,139.98,0,false,Australia,Credit Card
+ORD-026,2024-01-28,CUST-734,Clothing,Casual Sneakers,3,89.99,269.97,5,false,USA,Debit Card
+ORD-027,2024-01-30,CUST-845,Electronics,Portable Charger,4,29.99,119.96,0,false,Germany,PayPal
+ORD-028,2024-02-01,CUST-956,Home,Instant Pot,1,99.99,99.99,0,false,Canada,Credit Card
+ORD-029,2024-02-03,CUST-101,Electronics,iPad Case,2,34.99,69.98,0,true,USA,Credit Card
+ORD-030,2024-02-05,CUST-213,Books,AI Revolution,1,19.99,19.99,0,false,UK,PayPal
+ORD-031,2024-02-07,CUST-324,Electronics,Wireless Charger,3,39.99,119.97,0,false,USA,Credit Card
+ORD-032,2024-02-09,CUST-435,Home,Air Fryer,1,89.99,89.99,0,false,Germany,Credit Card
+ORD-033,2024-02-11,CUST-546,Clothing,Athletic Shorts,5,29.99,149.95,10,false,Australia,Debit Card
+ORD-034,2024-02-13,CUST-657,Electronics,Ring Light,1,79.99,79.99,0,false,USA,PayPal
+ORD-035,2024-02-15,CUST-768,Books,Deep Learning,2,54.99,109.98,5,false,Canada,Credit Card
